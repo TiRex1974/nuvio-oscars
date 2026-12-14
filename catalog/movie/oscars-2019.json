@@ -1,0 +1,67 @@
+{
+  "metas": [
+    {
+      "id": "tt6966692",
+      "type": "movie",
+      "name": "Green Book",
+      "poster": "https://images.metahub.space/poster/medium/tt6966692/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6155172",
+      "type": "movie",
+      "name": "Roma",
+      "poster": "https://images.metahub.space/poster/medium/tt6155172/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1727824",
+      "type": "movie",
+      "name": "Bohemian Rhapsody",
+      "poster": "https://images.metahub.space/poster/medium/tt1727824/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5083738",
+      "type": "movie",
+      "name": "The Favourite",
+      "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7125860",
+      "type": "movie",
+      "name": "If Beale Street Could Talk",
+      "poster": "https://images.metahub.space/poster/medium/tt7125860/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1825683",
+      "type": "movie",
+      "name": "Black Panther",
+      "poster": "https://images.metahub.space/poster/medium/tt1825683/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7349662",
+      "type": "movie",
+      "name": "BlacKkKlansman",
+      "poster": "https://images.metahub.space/poster/medium/tt7349662/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1213641",
+      "type": "movie",
+      "name": "First Man",
+      "poster": "https://images.metahub.space/poster/medium/tt1213641/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
+      "posterShape": "poster"
+    }
+  ]
+}

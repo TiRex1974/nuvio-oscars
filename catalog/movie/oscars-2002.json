@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0268978/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0139654",
+      "type": "movie",
+      "name": "Training Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0139654/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0285742",
+      "type": "movie",
+      "name": "Monster's Ball",
+      "poster": "https://images.metahub.space/poster/medium/tt0285742/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0280778",
+      "type": "movie",
+      "name": "Iris",
+      "poster": "https://images.metahub.space/poster/medium/tt0280778/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0280707",
+      "type": "movie",
+      "name": "Gosford Park",
+      "poster": "https://images.metahub.space/poster/medium/tt0280707/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0283509",
+      "type": "movie",
+      "name": "No Man's Land",
+      "poster": "https://images.metahub.space/poster/medium/tt0283509/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0126029",
+      "type": "movie",
+      "name": "Shrek",
+      "poster": "https://images.metahub.space/poster/medium/tt0126029/img",
+      "posterShape": "poster"
+    }
+  ]
+}

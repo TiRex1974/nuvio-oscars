@@ -1,0 +1,152 @@
+{
+  "id": "com.tirex.oscars.annual",
+  "version": "1.0.0",
+  "name": "Premios Óscar por año",
+  "description": "Ganadores de 13 categorías seleccionadas, por ceremonia",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "oscars-2026",
+      "name": "Óscar 2026"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2025",
+      "name": "Óscar 2025"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2024",
+      "name": "Óscar 2024"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2023",
+      "name": "Óscar 2023"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2022",
+      "name": "Óscar 2022"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2021",
+      "name": "Óscar 2021"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2020",
+      "name": "Óscar 2020"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2019",
+      "name": "Óscar 2019"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2018",
+      "name": "Óscar 2018"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2017",
+      "name": "Óscar 2017"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2016",
+      "name": "Óscar 2016"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2015",
+      "name": "Óscar 2015"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2014",
+      "name": "Óscar 2014"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2013",
+      "name": "Óscar 2013"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2012",
+      "name": "Óscar 2012"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2011",
+      "name": "Óscar 2011"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2010",
+      "name": "Óscar 2010"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2009",
+      "name": "Óscar 2009"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2008",
+      "name": "Óscar 2008"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2007",
+      "name": "Óscar 2007"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2006",
+      "name": "Óscar 2006"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2005",
+      "name": "Óscar 2005"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2004",
+      "name": "Óscar 2004"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2003",
+      "name": "Óscar 2003"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2002",
+      "name": "Óscar 2002"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2001",
+      "name": "Óscar 2001"
+    },
+    {
+      "type": "movie",
+      "id": "oscars-2000",
+      "name": "Óscar 2000"
+    }
+  ]
+}

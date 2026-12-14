@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt28607951",
+      "type": "movie",
+      "name": "Anora",
+      "poster": "https://images.metahub.space/poster/medium/tt28607951/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8999762",
+      "type": "movie",
+      "name": "The Brutalist",
+      "poster": "https://images.metahub.space/poster/medium/tt8999762/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21823606",
+      "type": "movie",
+      "name": "A Real Pain",
+      "poster": "https://images.metahub.space/poster/medium/tt21823606/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt20221436",
+      "type": "movie",
+      "name": "Emilia Pérez",
+      "poster": "https://images.metahub.space/poster/medium/tt20221436/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt20215234",
+      "type": "movie",
+      "name": "Conclave",
+      "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14961016",
+      "type": "movie",
+      "name": "I'm Still Here",
+      "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4772188",
+      "type": "movie",
+      "name": "Flow",
+      "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
+      "posterShape": "poster"
+    }
+  ]
+}

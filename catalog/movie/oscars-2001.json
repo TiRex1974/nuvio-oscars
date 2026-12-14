@@ -1,0 +1,46 @@
+{
+  "metas": [
+    {
+      "id": "tt0172495",
+      "type": "movie",
+      "name": "Gladiator",
+      "poster": "https://images.metahub.space/poster/medium/tt0172495/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0181865",
+      "type": "movie",
+      "name": "Traffic",
+      "poster": "https://images.metahub.space/poster/medium/tt0181865/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0195685",
+      "type": "movie",
+      "name": "Erin Brockovich",
+      "poster": "https://images.metahub.space/poster/medium/tt0195685/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0183659",
+      "type": "movie",
+      "name": "Pollock",
+      "poster": "https://images.metahub.space/poster/medium/tt0183659/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0190332",
+      "type": "movie",
+      "name": "Crouching Tiger, Hidden Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt0190332/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0181875",
+      "type": "movie",
+      "name": "Almost Famous",
+      "poster": "https://images.metahub.space/poster/medium/tt0181875/img",
+      "posterShape": "poster"
+    }
+  ]
+}

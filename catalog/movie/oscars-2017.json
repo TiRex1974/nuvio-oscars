@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt4975722",
+      "type": "movie",
+      "name": "Moonlight",
+      "poster": "https://images.metahub.space/poster/medium/tt4975722/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3783958",
+      "type": "movie",
+      "name": "La La Land",
+      "poster": "https://images.metahub.space/poster/medium/tt3783958/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4034228",
+      "type": "movie",
+      "name": "Manchester by the Sea",
+      "poster": "https://images.metahub.space/poster/medium/tt4034228/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2671706",
+      "type": "movie",
+      "name": "Fences",
+      "poster": "https://images.metahub.space/poster/medium/tt2671706/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3040964",
+      "type": "movie",
+      "name": "The Jungle Book",
+      "poster": "https://images.metahub.space/poster/medium/tt3040964/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5186714",
+      "type": "movie",
+      "name": "The Salesman",
+      "poster": "https://images.metahub.space/poster/medium/tt5186714/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2948356",
+      "type": "movie",
+      "name": "Zootopia",
+      "poster": "https://images.metahub.space/poster/medium/tt2948356/img",
+      "posterShape": "poster"
+    }
+  ]
+}
